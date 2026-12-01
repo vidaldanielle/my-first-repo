@@ -1,5 +1,5 @@
 def search_policies(policies, keyword):
-    q = keyword.strip().lower()
+    q = (keyword or "").strip().lower()
 
     if q == "":
         return policies
