@@ -1,8 +1,8 @@
-function Header({ count, total }) {
+function Header({ count }) {
   return (
     <header>
       <h1>HR Policy Search</h1>
-      <p>Nahanap: {count} sa {total}</p>
+      {typeof count === "number" && <p>Nahanap: {count}</p>}
     </header>
   );
 }
