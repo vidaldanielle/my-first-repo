@@ -51,6 +51,7 @@ function App() {
           type="text"
           className="search-box"
           placeholder="Hanapin ang polisiya..."
+          aria-label="Hanapin ang polisiya"
           value={query}
           onChange={(event) => setQuery(event.target.value)}
         />
